@@ -29,6 +29,14 @@
 | 5.3 | Функції з розгалуженнями та циклами | [звіт](Lab_5_3/README.md) | [Report_Lab_5_3.docx](Lab_5_3/Report_Lab_5_3.docx) | [Lab_5_3.cpp](Lab_5_3/Lab_5_3.cpp) |
 | 5.4 | Суми та добутки за допомогою рекурсії | [звіт](Lab_5_4/README.md) | [Report_Lab_5_4.docx](Lab_5_4/Report_Lab_5_4.docx) | [Lab_5_4.cpp](Lab_5_4/Lab_5_4.cpp) |
 | 5.5 | Рекурсивні функції | [звіт](Lab_5_5/README.md) | [Report_Lab_5_5.docx](Lab_5_5/Report_Lab_5_5.docx) | [Lab_5_5.cpp](Lab_5_5/Lab_5_5.cpp) |
+| 6.1 (ітераційно) | Пошук елементів одновимірного масиву | [звіт](Lab_6_1/README.md) | [Report_Lab_6_1.docx](Lab_6_1/Report_Lab_6_1.docx) | [Lab_6_1.cpp](Lab_6_1/Lab_6_1.cpp) |
+| 6.1 (рекурсивно) | Пошук елементів одновимірного масиву | [звіт](Lab_6_1_r/README.md) | [Report_Lab_6_1_r.docx](Lab_6_1_r/Report_Lab_6_1_r.docx) | [Lab_6_1_r.cpp](Lab_6_1_r/Lab_6_1_r.cpp) |
+| 6.2 (ітераційно) | Опрацювання одновимірних масивів | [звіт](Lab_6_2/README.md) | [Report_Lab_6_2.docx](Lab_6_2/Report_Lab_6_2.docx) | [Lab_6_2.cpp](Lab_6_2/Lab_6_2.cpp) |
+| 6.2 (рекурсивно) | Опрацювання одновимірних масивів | [звіт](Lab_6_2_r/README.md) | [Report_Lab_6_2_r.docx](Lab_6_2_r/Report_Lab_6_2_r.docx) | [Lab_6_2_r.cpp](Lab_6_2_r/Lab_6_2_r.cpp) |
+| 6.3 (ітераційно) | Масиви: звичайні функції та шаблони | [звіт](Lab_6_3/README.md) | [Report_Lab_6_3.docx](Lab_6_3/Report_Lab_6_3.docx) | [Lab_6_3.cpp](Lab_6_3/Lab_6_3.cpp) |
+| 6.3 (рекурсивно) | Масиви: звичайні функції та шаблони | [звіт](Lab_6_3_r/README.md) | [Report_Lab_6_3_r.docx](Lab_6_3_r/Report_Lab_6_3_r.docx) | [Lab_6_3_r.cpp](Lab_6_3_r/Lab_6_3_r.cpp) |
+| 6.4 (ітераційно) | Опрацювання та впорядкування динамічних масивів | [звіт](Lab_6_4/README.md) | [Report_Lab_6_4.docx](Lab_6_4/Report_Lab_6_4.docx) | [Lab_6_4.cpp](Lab_6_4/Lab_6_4.cpp) |
+| 6.4 (рекурсивно) | Опрацювання та впорядкування динамічних масивів | [звіт](Lab_6_4_r/README.md) | [Report_Lab_6_4_r.docx](Lab_6_4_r/Report_Lab_6_4_r.docx) | [Lab_6_4_r.cpp](Lab_6_4_r/Lab_6_4_r.cpp) |
 
 Усі програми зібрані в одне рішення Visual Studio 2022: [AP_labs.sln](AP_labs.sln) (кожна лабораторна — окремий проект). Скріни виконання програм у Visual Studio лежать у папках `screens/` відповідних лабораторних.
 
