@@ -37,36 +37,36 @@ Ostap Turkiv
 
 $ git add . ':!Lab_5_0' ':!Lab_2_0'
 
-$ git commit -q -m 'Labs 1.1-5.5 (variant 33): programs and reports' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+$ git commit -q -m 'Labs 1.1-5.5 (variant 33): programs and reports'
 
 $ git log --oneline
-71e42f4 Labs 1.1-5.5 (variant 33): programs and reports
+263966f Labs 1.1-5.5 (variant 33): programs and reports
 
 $ git add Lab_2_0/1.txt
 
-$ git commit -m 'Lab 2.0: add 1.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-[master 45fd7bf] Lab 2.0: add 1.txt
+$ git commit -m 'Lab 2.0: add 1.txt'
+[master f221044] Lab 2.0: add 1.txt
  1 file changed, 1 insertion(+)
  create mode 100644 Lab_2_0/1.txt
 
-$ git commit -am 'Lab 2.0: change 1.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+$ git commit -am 'Lab 2.0: change 1.txt'
 [master ba9fa2a] Lab 2.0: change 1.txt
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 $ git log --oneline
 ba9fa2a Lab 2.0: change 1.txt
-45fd7bf Lab 2.0: add 1.txt
-71e42f4 Labs 1.1-5.5 (variant 33): programs and reports
+f221044 Lab 2.0: add 1.txt
+263966f Labs 1.1-5.5 (variant 33): programs and reports
 
 $ cat Lab_2_0/1.txt
 1 - changed
 
 $ git reset --hard HEAD~1
-HEAD is now at 45fd7bf Lab 2.0: add 1.txt
+HEAD is now at f221044 Lab 2.0: add 1.txt
 
 $ git log --oneline
-45fd7bf Lab 2.0: add 1.txt
-71e42f4 Labs 1.1-5.5 (variant 33): programs and reports
+f221044 Lab 2.0: add 1.txt
+263966f Labs 1.1-5.5 (variant 33): programs and reports
 
 $ cat Lab_2_0/1.txt
 1
@@ -84,23 +84,23 @@ $ git rm -q Lab_2_0/1.txt
 
 $ git add Lab_2_0/2.txt
 
-$ git commit -m 'branch_02: replace 1.txt with 2.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-[branch_02 d4d3d49] branch_02: replace 1.txt with 2.txt
+$ git commit -m 'branch_02: replace 1.txt with 2.txt'
+[branch_02 388c8f8] branch_02: replace 1.txt with 2.txt
  2 files changed, 1 insertion(+), 1 deletion(-)
  delete mode 100644 Lab_2_0/1.txt
  create mode 100644 Lab_2_0/2.txt
 
-$ git commit -am 'branch_02: change 2.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+$ git commit -am 'branch_02: change 2.txt'
 [branch_02 51e4f3e] branch_02: change 2.txt
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 $ git log --oneline -3
 51e4f3e branch_02: change 2.txt
-d4d3d49 branch_02: replace 1.txt with 2.txt
-45fd7bf Lab 2.0: add 1.txt
+388c8f8 branch_02: replace 1.txt with 2.txt
+f221044 Lab 2.0: add 1.txt
 
 $ git reset --hard HEAD~1
-HEAD is now at d4d3d49 branch_02: replace 1.txt with 2.txt
+HEAD is now at 388c8f8 branch_02: replace 1.txt with 2.txt
 
 $ cat Lab_2_0/2.txt
 2
@@ -113,27 +113,27 @@ $ ls Lab_2_0
 
 $ git add Lab_2_0/3.txt
 
-$ git commit -m 'master: add 3.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-[master b531801] master: add 3.txt
+$ git commit -m 'master: add 3.txt'
+[master 18570ee] master: add 3.txt
  1 file changed, 1 insertion(+)
  create mode 100644 Lab_2_0/3.txt
 
-$ git commit -am 'master: change 3.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+$ git commit -am 'master: change 3.txt'
 [master 6f13ca2] master: change 3.txt
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 $ git reset --hard HEAD~1
-HEAD is now at b531801 master: add 3.txt
+HEAD is now at 18570ee master: add 3.txt
 
 $ cat Lab_2_0/3.txt
 3
 
 $ git log --oneline --graph --all
-* b531801 master: add 3.txt
-| * d4d3d49 branch_02: replace 1.txt with 2.txt
+* 18570ee master: add 3.txt
+| * 388c8f8 branch_02: replace 1.txt with 2.txt
 |/  
-* 45fd7bf Lab 2.0: add 1.txt
-* 71e42f4 Labs 1.1-5.5 (variant 33): programs and reports
+* f221044 Lab 2.0: add 1.txt
+* 263966f Labs 1.1-5.5 (variant 33): programs and reports
 ```
 
 ### 3. Копіювання у віддалений репозиторій
@@ -160,13 +160,13 @@ remote:
 To https://github.com/ostapturkiv317-creator/AP_labs.git
  * [new branch]      branch_02 -> branch_02
 branch 'branch_02' set up to track 'origin/branch_02'.
-$ git commit -am 'master: update 3.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-[master 337c39e] master: update 3.txt
+$ git commit -am 'master: update 3.txt'
+[master b86acf9] master: update 3.txt
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 $ git push
 To https://github.com/ostapturkiv317-creator/AP_labs.git
-   b531801..337c39e  master -> master
+   18570ee..b86acf9  master -> master
 
 $ git status -sb
 ## master...origin/master
@@ -181,7 +181,7 @@ $ git status -sb
 ```text
 $ git add Lab_2_0/local.txt
 
-$ git commit -m 'local only: add local.txt' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+$ git commit -m 'local only: add local.txt'
 [master 595400c] local only: add local.txt
  1 file changed, 1 insertion(+)
  create mode 100644 Lab_2_0/local.txt
@@ -194,7 +194,7 @@ $ git status -sb
 $ git fetch origin
 
 $ git reset --hard origin/master
-HEAD is now at 337c39e master: update 3.txt
+HEAD is now at b86acf9 master: update 3.txt
 
 $ git pull
 Already up to date.
@@ -222,7 +222,7 @@ $ git branch -a
   remotes/origin/branch_02
   remotes/origin/master
 
-$ git merge branch_02 -m 'Merge branch branch_02 into master' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+$ git merge branch_02 -m 'Merge branch branch_02 into master'
 Merge made by the 'ort' strategy.
  Lab_2_0/1.txt | 1 -
  Lab_2_0/2.txt | 1 +
@@ -237,17 +237,17 @@ README.md
 
 $ git push origin master
 To https://github.com/ostapturkiv317-creator/AP_labs.git
-   337c39e..cec0b19  master -> master
+   b86acf9..c4631e4  master -> master
 
 $ git log --oneline --graph --all
-*   cec0b19 Merge branch branch_02 into master
+*   c4631e4 Merge branch branch_02 into master
 |\  
-| * d4d3d49 branch_02: replace 1.txt with 2.txt
-* | 337c39e master: update 3.txt
-* | b531801 master: add 3.txt
+| * 388c8f8 branch_02: replace 1.txt with 2.txt
+* | b86acf9 master: update 3.txt
+* | 18570ee master: add 3.txt
 |/  
-* 45fd7bf Lab 2.0: add 1.txt
-* 71e42f4 Labs 1.1-5.5 (variant 33): programs and reports
+* f221044 Lab 2.0: add 1.txt
+* 263966f Labs 1.1-5.5 (variant 33): programs and reports
 ```
 
 ## Висновки

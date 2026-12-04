@@ -22,15 +22,15 @@
 
 ```text
 $ git log --oneline -1 -- Lab_5_1
-71e42f4 Labs 1.1-5.5 (variant 33): programs and reports
+263966f Labs 1.1-5.5 (variant 33): programs and reports
 
 $ git ls-tree --name-only origin/master Lab_5_1/
 Lab_5_1/Lab_5_1.cpp
 Lab_5_1/README.md
 
 $ git ls-remote --heads origin
-d4d3d4994e597ec48e66054445d687ea23a87dcd	refs/heads/branch_02
-cec0b193632597f3587bad331314e8330852e352	refs/heads/master
+388c8f8b87e49db61ed7f5b079c987b15324da9a	refs/heads/branch_02
+c4631e41944152aa7528be3239bdbb9ab1385e0b	refs/heads/master
 ```
 
 ### 2. Unit-тест
@@ -111,8 +111,8 @@ Switched to a new branch 'testbranch'
 
 $ git add Lab_5_0/UnitTest_5_0.cpp
 
-$ git commit -m 'Lab 5.0: add unit test for f(x) from lab 5.1' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-[testbranch efbb95c] Lab 5.0: add unit test for f(x) from lab 5.1
+$ git commit -m 'Lab 5.0: add unit test for f(x) from lab 5.1'
+[testbranch c4e5102] Lab 5.0: add unit test for f(x) from lab 5.1
  1 file changed, 45 insertions(+)
  create mode 100644 Lab_5_0/UnitTest_5_0.cpp
 
@@ -129,8 +129,8 @@ $ git checkout master
 Switched to branch 'master'
 Your branch is up to date with 'origin/master'.
 
-$ git merge testbranch -m 'Merge branch testbranch into master' -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-Updating cec0b19..efbb95c
+$ git merge testbranch -m 'Merge branch testbranch into master'
+Updating c4631e4..c4e5102
 Fast-forward (no commit created; -m option ignored)
  Lab_5_0/UnitTest_5_0.cpp | 45 +++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 45 insertions(+)
@@ -138,14 +138,14 @@ Fast-forward (no commit created; -m option ignored)
 
 $ git push origin master
 To https://github.com/ostapturkiv317-creator/AP_labs.git
-   cec0b19..efbb95c  master -> master
+   c4631e4..c4e5102  master -> master
 
 $ git log --oneline --graph -4
-* efbb95c Lab 5.0: add unit test for f(x) from lab 5.1
-*   cec0b19 Merge branch branch_02 into master
+* c4e5102 Lab 5.0: add unit test for f(x) from lab 5.1
+*   c4631e4 Merge branch branch_02 into master
 |\  
-| * d4d3d49 branch_02: replace 1.txt with 2.txt
-* | 337c39e master: update 3.txt
+| * 388c8f8 branch_02: replace 1.txt with 2.txt
+* | b86acf9 master: update 3.txt
 ```
 
 ## Висновки
